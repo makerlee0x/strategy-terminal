@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { discipleLive } from './lib/launch';
 
 // Kill common exploit probes (PHP CGI, WordPress, env dumps, etc.) before they hit app code.
 const BLOCK =
@@ -27,6 +28,14 @@ export function middleware(req) {
     return new NextResponse('Not found', {
       status: 404,
       headers: { 'X-Content-Type-Options': 'nosniff', 'Cache-Control': 'no-store' }
+    });
+  }
+
+  // Disciple page + its assets stay 404 on production until launch (lib/launch.js).
+  if (/^\/disciple(?:\/|$)/.test(pathname) && !discipleLive(Date.now(), process.env.VERCEL_ENV)) {
+    return new NextResponse('Not found', {
+      status: 404,
+      headers: { 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex', 'X-Content-Type-Options': 'nosniff' }
     });
   }
 

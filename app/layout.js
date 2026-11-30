@@ -1,4 +1,5 @@
 import './globals.css';
+import AfterLaunch from './AfterLaunch';
 
 const title = 'STRATEGY COIN · Amplified MSTR';
 const description =
@@ -108,9 +109,11 @@ export default function L({ children }) {
             <a className="l" href="/mstr/">
               mstr on-chain
             </a>
-            <a className="l" href="/disciple/">
-              disciple
-            </a>
+            <AfterLaunch>
+              <a className="l" href="/disciple/">
+                disciple
+              </a>
+            </AfterLaunch>
             <a className="buy" href="/#buy">
               buy $strategy
             </a>
@@ -148,10 +151,12 @@ export default function L({ children }) {
               </svg>
               Dexscreener
             </a>
-            <a href="/disciple/">
-              <img src="/disciple/disciple-mark-light.svg" alt="" width="14" height="14" aria-hidden="true" />
-              Disciple
-            </a>
+            <AfterLaunch>
+              <a href="/disciple/">
+                <img src="/disciple/disciple-mark-light.svg" alt="" width="14" height="14" aria-hidden="true" />
+                Disciple
+              </a>
+            </AfterLaunch>
             <a className="egg" href="/terminal/" title="terminal" aria-label="Open the STRATEGY COIN terminal">
               C:\&gt;
               <span className="cur" aria-hidden="true" />
