@@ -1,7 +1,7 @@
 'use client';
 // Landing page: the hybrid mockup (B1 red poster hero, A3 oxblood body). Detailed coin data lives on /strategy.
 import { fmt, num } from './data'; import ShareButton from './sharebtn'; import { useLive } from '../lib/useLive'; import { HOME } from './feeds'; import Actions, { CopyAddr, ADDR } from './strategy/Modals'; import ShareOfSupply from './supply'; import { EightKBanner } from './eightk'; import { eightK, isFresh } from '../lib/eightk.mjs'; import { useEffect, useState } from 'react'; import { Mark } from './mark';
-import HeroBuybar from './HeroBuybar';
+import HeroBuybar from './HeroBuybar'; import AfterLaunch from './AfterLaunch';
 export default function Home({ init }) {
   const [SM, PB, F8, T, PO, RH] = useLive(HOME, undefined, init);
   const [force8k, setForce8k] = useState(false); useEffect(() => setForce8k(new URLSearchParams(location.search).get('8k') === '1'), []);
@@ -56,6 +56,11 @@ export default function Home({ init }) {
 
     <section><h2 className="sec-h">Got MSTR? Put it to work.</h2><p className="sub" style={{ margin: '0 0 28px' }}>The one-stop shop for stock token holders. Every MSTR token, every chain, and what you can do with it.</p>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 18 }}>{tile('/mstr/#work', 'Earn fees', 'Robinhood Chain pools')}{tile('/mstr/#work', 'Borrow', 'Teller · Longbow')}{tile('/mstr/#work', 'Trade 24/7', 'Hyperliquid perps')}{tile('/mstr/#overview', 'Track it', 'every MSTR token, every chain', 1)}</div></section>
+
+    <AfterLaunch><section id="disciple" style={{ display: 'flex', flexWrap: 'wrap', gap: 28, alignItems: 'center', background: 'var(--dk)', padding: 36, margin: '72px 0 0', boxShadow: '6px 6px 0 var(--red)' }}>
+      <img src="/disciple/disciple-mark-light.svg" alt="" width="72" height="72" />
+      <div style={{ flex: '999 1 380px' }}><div className="d" style={{ fontSize: 34, lineHeight: 1.05, margin: '6px 0' }}>Send MSTR to the moon.</div><div style={{ fontSize: 13 }}>Disciple is the rocket launchpad on Robinhood Chain. Every BOOST buys MSTR.</div></div>
+      <a className="btn" href="/disciple/" style={{ marginTop: 0 }}>see how →</a></section></AfterLaunch>
 
     <section style={{ background: 'var(--red)', color: 'var(--on-red)', padding: 36, display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', margin: '72px 0 0' }}>
       <div style={{ flex: '999 1 420px' }}><div className="d" style={{ fontSize: 34, lineHeight: 1.05 }}>{T?.totals?.circ ? num(T.totals.circ) : '—'} MSTR tokens on-chain.</div><div style={{ fontSize: 13, marginTop: 8 }}>{fmt(T?.totals?.mcap)} of MSTR, tokenized and trading 24/7. Every token, every chain.</div></div>
