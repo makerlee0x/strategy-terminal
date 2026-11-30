@@ -58,9 +58,9 @@ export default function Home({ init }) {
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 18 }}>{tile('/mstr/#work', 'Earn fees', 'Robinhood Chain pools')}{tile('/mstr/#work', 'Borrow', 'Teller · Longbow')}{tile('/mstr/#work', 'Trade 24/7', 'Hyperliquid perps')}{tile('/mstr/#overview', 'Track it', 'every MSTR token, every chain', 1)}</div></section>
 
     <section id="disciple" style={{ display: 'flex', flexWrap: 'wrap', gap: 28, alignItems: 'center', background: 'var(--dk)', padding: 36, margin: '72px 0 0', boxShadow: '6px 6px 0 var(--red)' }}>
-      <img src="/disciple/rocket.webp" alt="" width="221" height="609" style={{ width: 54, height: 'auto', transform: 'rotate(12deg)' }} />
-      <div style={{ flex: '999 1 380px' }}><div className="k" style={{ color: '#f2c14e' }}>Mission file 021</div><div className="d" style={{ fontSize: 34, lineHeight: 1.05, margin: '6px 0' }}>Disciple is go.</div><div style={{ fontSize: 13 }}>The rocket launchpad on Robinhood Chain. Every new rocket is paired with $STRATEGY.</div></div>
-      <a className="btn" href="/disciple/" style={{ marginTop: 0 }}>mission briefing →</a></section>
+      <img src="/disciple/disciple-mark-light.svg" alt="" width="72" height="72" />
+      <div style={{ flex: '999 1 380px' }}><div className="d" style={{ fontSize: 34, lineHeight: 1.05, margin: '6px 0' }}>Send MSTR to the moon.</div><div style={{ fontSize: 13 }}>Disciple is the rocket launchpad on Robinhood Chain. Every BOOST buys MSTR.</div></div>
+      <a className="btn" href="/disciple/" style={{ marginTop: 0 }}>see how →</a></section>
 
     <section style={{ background: 'var(--red)', color: 'var(--on-red)', padding: 36, display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', margin: '72px 0 0' }}>
       <div style={{ flex: '999 1 420px' }}><div className="d" style={{ fontSize: 34, lineHeight: 1.05 }}>{T?.totals?.circ ? num(T.totals.circ) : '—'} MSTR tokens on-chain.</div><div style={{ fontSize: 13, marginTop: 8 }}>{fmt(T?.totals?.mcap)} of MSTR, tokenized and trading 24/7. Every token, every chain.</div></div>

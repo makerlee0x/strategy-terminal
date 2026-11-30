@@ -148,6 +148,10 @@ export default function L({ children }) {
               </svg>
               Dexscreener
             </a>
+            <a href="/disciple/">
+              <img src="/disciple/disciple-mark-light.svg" alt="" width="14" height="14" aria-hidden="true" />
+              Disciple
+            </a>
             <a className="egg" href="/terminal/" title="terminal" aria-label="Open the STRATEGY COIN terminal">
               C:\&gt;
               <span className="cur" aria-hidden="true" />
