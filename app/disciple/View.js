@@ -14,7 +14,7 @@ const FEEDS = [
 const STAGES = [
   ['Launch', 'New rockets on Disciple launch paired with $STRATEGY by default.'],
   ['Boost', 'Every BOOST routes USDG → MSTR → $STRATEGY → the rocket. $STRATEGY gets bought on the way in.'],
-  ['Max-Q', 'Buying $STRATEGY adds MSTR to the $STRATEGY/MSTR pool. More MSTR behind every 1M coins.'],
+  ['Stack', 'Buying $STRATEGY adds MSTR to the $STRATEGY/MSTR pool. More MSTR behind every 1M coins.'],
   ['Orbit', 'At orbit, the $STRATEGY a rocket raised is locked in its LP for good. More rockets, more $STRATEGY. Repeat.']
 ];
 const T0 = 10;
