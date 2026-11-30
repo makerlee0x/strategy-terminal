@@ -6,8 +6,8 @@ import { useEffect, useState } from 'react'; import { Mark } from '../mark';
 const DISCIPLE_URL = 'https://disciple.vip/';
 const FLYWHEEL_URL = 'https://disciple.vip/strategy'; // "What's The Strategy" page (disciple PR #816)
 const FEEDS = [
-  { id: '01', name: 'Product walkthrough', cam: 'FEED 01 · COCKPIT CAM', src: '', poster: '' },
-  { id: '02', name: 'Launch footage', cam: 'FEED 02 · PAD CAM', src: '', poster: '' }
+  { id: '01', name: 'Disciple launch video', cam: 'FEED 01 · COCKPIT CAM', src: '/disciple/launch.mp4', poster: '/disciple/launch-poster.webp' },
+  { id: '02', name: 'One small step', cam: 'FEED 02 · PAD CAM', src: '/disciple/one-small-step.mp4', poster: '/disciple/one-small-step-poster.webp' }
 ];
 // The flywheel, one rocket stage per step. Mirrors disciple.vip/strategy (web/content/strategy.ts):
 // no buyback/burn/guarantee language, "Team" never "owner".
