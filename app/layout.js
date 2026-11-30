@@ -108,6 +108,9 @@ export default function L({ children }) {
             <a className="l" href="/mstr/">
               mstr on-chain
             </a>
+            <a className="l" href="/disciple/">
+              disciple
+            </a>
             <a className="buy" href="/#buy">
               buy $strategy
             </a>
