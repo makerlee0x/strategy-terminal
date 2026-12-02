@@ -4,7 +4,8 @@ export default function robots() {
     rules: [
       {
         userAgent: '*',
-        allow: ['/', '/strategy', '/mstr', '/8k', '/terminal', '/share/', '/llms.txt', '/agents.txt'],
+        // /api/card/ is the share-card images: X's Twitterbot obeys robots.txt and drops the image if it's disallowed.
+        allow: ['/', '/strategy', '/mstr', '/8k', '/disciple', '/terminal', '/share/', '/api/card/', '/llms.txt', '/agents.txt'],
         disallow: [
           '/api/',
           '/*.php$',
@@ -30,7 +31,7 @@ export default function robots() {
           'Applebot-Extended',
           'CCBot'
         ],
-        allow: ['/', '/strategy', '/mstr', '/8k', '/llms.txt', '/agents.txt'],
+        allow: ['/', '/strategy', '/mstr', '/8k', '/disciple', '/llms.txt', '/agents.txt'],
         disallow: ['/api/', '/terminal']
       }
     ],
